@@ -5,7 +5,7 @@
 Clutch Time is a top-down arcade time-trial racer that runs in your browser. Drift through 12 handmade tracks, dodge hazards, and finish fast enough to earn all three stars on every level. It's one HTML file with no downloads or installs, and it works on desktop and mobile.
 
 <!-- PLAY_LINK_START -->
-_The play link goes here once the game is published on GitHub Pages._
+**▶️ [Play Clutch Time](https://aura67man.github.io/Clutch-Time/)** _(live once GitHub Pages is turned on, see "Publish on GitHub Pages" below)_
 <!-- PLAY_LINK_END -->
 
 ---
@@ -58,7 +58,20 @@ The star bar under the timer shows the next target and how far ahead or behind y
 ### Star times for every level
 
 <!-- STAR_TIMES_START -->
-_The verification script fills this table in automatically._
+| # | Level | World | ⭐⭐⭐ | ⭐⭐ | Time limit |
+|---|---|---|---|---|---|
+| 1 | First Gear | Sunny Suburbs | 22.9s | 27.3s | 34.9s |
+| 2 | Cone Zone | Sunny Suburbs | 23.0s | 27.4s | 35.1s |
+| 3 | Hairpin Hill | Sunny Suburbs | 23.7s | 28.2s | 36.1s |
+| 4 | Turbo Lane | Sunny Suburbs | 23.2s | 27.6s | 35.3s |
+| 5 | Ramp It | Dusty Canyon | 23.1s | 27.5s | 35.2s |
+| 6 | Slick Slide | Dusty Canyon | 24.5s | 29.2s | 37.4s |
+| 7 | Mesa Sprint | Dusty Canyon | 25.4s | 30.2s | 38.6s |
+| 8 | Canyon Run | Dusty Canyon | 40.0s | 47.6s | 60.9s |
+| 9 | Rush Hour | Neon Night City | 38.1s | 45.4s | 58.0s |
+| 10 | Drift District | Neon Night City | 29.0s | 34.5s | 44.2s |
+| 11 | Gridlock | Neon Night City | 36.0s | 42.8s | 54.8s |
+| 12 | Clutch Time | Neon Night City | 46.8s | 55.7s | 71.2s |
 <!-- STAR_TIMES_END -->
 
 ---
